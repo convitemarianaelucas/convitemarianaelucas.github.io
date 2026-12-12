@@ -1,6 +1,6 @@
 const $=id=>document.getElementById(id),cfg=conviteConfig;document.body.classList.add('lock');$('main').inert=true;
 const intro=$('intro'),openButton=$('open'),frames=[openButton.querySelector('img')];let finished=false;
-const ready=Promise.all([1,2,3,4].map(async i=>{const img=new Image();img.className='frame';img.alt='';img.src=`frames/${String(i).padStart(2,'0')}.webp`;try{await img.decode();frames[i]=img;openButton.append(img)}catch{frames[i]=null}}));
+const ready=Promise.all([1,2,3,4].map(async i=>{const img=new Image();img.className='frame';img.alt='';img.src=`${String(i).padStart(2,'0')}.webp`;try{await img.decode();frames[i]=img;openButton.append(img)}catch{frames[i]=null}}));
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 function finish(){if(finished)return;finished=true;intro.hidden=true;document.body.classList.remove('lock');$('main').inert=false;window.scrollTo(0,0)}
 openButton.onclick=async()=>{openButton.disabled=true;if(matchMedia('(prefers-reduced-motion: reduce)').matches){finish();return}await Promise.race([ready,wait(1800)]);if(finished)return;for(let i=1;i<=4;i++){if(finished)return;if(!frames[i])continue;frames[i].classList.add('active');await wait(i===4?850:650)}if(finished)return;intro.classList.add('reveal');await wait(650);finish()};document.addEventListener('keydown',e=>{if(e.key==='Escape')finish()});
