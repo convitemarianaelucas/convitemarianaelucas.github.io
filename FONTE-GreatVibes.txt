@@ -1,0 +1,6 @@
+Great Vibes Regular — Robert Leuschke
+SIL Open Font License 1.1
+Official source: https://github.com/google/fonts/tree/main/ofl/greatvibes
+Downloaded from: https://raw.githubusercontent.com/google/fonts/main/ofl/greatvibes/GreatVibes-Regular.ttf
+The .woff is a lossless webfont container conversion of the official .ttf.
+Font name and glyph outlines are unchanged. Portuguese accents checked.

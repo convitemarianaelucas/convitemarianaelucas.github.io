@@ -3,39 +3,105 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#eee9df">
+  <meta name="theme-color" content="#f5f2eb">
   <title>Convite de Casamento | Mariana &amp; Lucas</title>
-  <meta name="description" content="O amor nos trouxe até aqui. Venha celebrar o casamento de Mariana e Lucas.">
+  <meta name="description" content="O amor nos trouxe até aqui. Queremos celebrar este dia com você. Mariana e Lucas — 10 de outubro de 2026, às 16h, no Veneza Eventos.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Convite de Casamento | Mariana &amp; Lucas">
-  <meta property="og:description" content="18 de setembro de 2027 — um dia para celebrar o amor.">
+  <meta property="og:description" content="10 de outubro de 2026, às 16h. Veneza Eventos, Lagoa Santa.">
   <meta property="og:url" content="https://convitemarianaelucas.github.io/">
   <meta property="og:image" content="https://convitemarianaelucas.github.io/capa-v12.jpg">
   <meta property="og:image:alt" content="Convite marfim com monograma M e L em relevo e laço preto.">
-  <link rel="stylesheet" href="./estilo.css?v=12">
-  <link rel="stylesheet" href="./capa.css?v=12">
   <link rel="preload" href="./capa-v12.jpg" as="image">
-  <script defer src="./config.js"></script>
-  <script defer src="./convite.js?v=12"></script>
-  <script defer src="./abertura.js?v=12"></script>
+  <link rel="preload" href="./casal-jardim.webp" as="image">
+  <link rel="preload" href="./GreatVibes-Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="./estilo.css?v=13">
+  <link rel="stylesheet" href="./capa.css?v=13">
+  <script defer src="./config.js?v=13"></script>
+  <script defer src="./convite.js?v=13"></script>
+  <script defer src="./abertura.js?v=13"></script>
 </head>
 <body>
   <div id="intro" data-state="closed" hidden role="dialog" aria-modal="true" aria-label="Abrir o convite de Mariana e Lucas">
     <div class="intro-background" aria-hidden="true"></div>
     <div class="cover-stage" aria-hidden="true">
-      <div class="paper-space">
-        <div class="paper-leaf paper-main"></div>
-        <div class="paper-leaf paper-side"></div>
-      </div>
-      <video id="bow-video" muted playsinline webkit-playsinline preload="auto" poster="./capa-v12.jpg" disablepictureinpicture disableremoteplayback tabindex="-1">
-        <source src="./laco-abertura.mp4?v=12" type="video/mp4">
-      </video>
+      <div class="paper-space"><div class="paper-leaf paper-main"></div><div class="paper-leaf paper-side"></div></div>
+      <video id="bow-video" muted playsinline webkit-playsinline preload="auto" poster="./capa-v12.jpg" disablepictureinpicture disableremoteplayback tabindex="-1"><source src="./laco-abertura.mp4?v=13" type="video/mp4"></video>
     </div>
-    <button id="open" type="button" aria-label="Desamarrar o laço e abrir o convite">
-      <span class="opening-hint">Toque para abrir</span>
-    </button>
+    <button id="open" type="button" aria-label="Desamarrar o laço e abrir o convite"><span class="opening-hint">Toque para abrir</span></button>
     <p id="opening-status" role="status" aria-live="polite"></p>
     <button id="skip-opening" type="button" hidden>Ver convite</button>
   </div>
-<main id="main" tabindex="-1"><section class="hero"><span class="eyebrow">O NOSSO CASAMENTO</span><h1>Mariana<br><i>&</i><br>Lucas</h1><p class="date">18 · 09 · 2027</p><p>O amor nos trouxe até aqui.<br>Queremos celebrar este dia com você.</p><a href="#evento" class="down">↓</a></section><section id="evento"><span class="eyebrow">RESERVE A DATA</span><h2>O grande dia</h2><p>Sábado, 18 de setembro de 2027<br>às 16 horas</p><div id="count" class="count"></div><h3>Cerimônia & recepção</h3><p>Local a definir</p><a id="map" class="btn" hidden>Como chegar</a></section><section><span class="eyebrow">SUA PRESENÇA É ESPECIAL</span><h2>Confirme sua presença</h2><p id="demo">Modelo demonstrativo — nenhum dado será enviado.</p><form id="formulario"><label for="nome">Nome conforme o convite</label><input id="nome" name="nome" required maxlength="120" autocomplete="name"><button class="btn">Confirmar presença</button></form><p id="resposta" role="status"></p></section><section><h2>Lista de presentes</h2><p>O maior presente é ter você conosco.</p><a id="gift" class="btn" hidden>Ver lista de presentes</a></section><footer><button id="replay-opening" type="button" hidden>Rever abertura</button><br>M │ L<br><small>Design por Dabi Visual Design</small></footer></main></body></html>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="nomes">
+      <img class="hero-photo" src="./casal-jardim.webp" width="1024" height="1536" alt="Noivos correndo de mãos dadas em um jardim, em uma fotografia em preto e branco." fetchpriority="high" decoding="async">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 id="nomes" class="couple-names"><span>Mariana</span><span class="ampersand">&amp;</span><span>Lucas</span></h1>
+        <div class="hero-bottom">
+          <p>O amor nos trouxe até aqui.<br>Queremos celebrar este dia com você.</p>
+          <a href="#evento" class="down" aria-label="Ver a data e o local do casamento"><svg viewBox="0 0 24 44" fill="none" aria-hidden="true"><path d="M12 1v39M3 31l9 10 9-10" stroke="currentColor" stroke-width="1.3"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section id="evento" class="event-section section" aria-labelledby="data-evento">
+      <div class="section-inner">
+        <p class="eyebrow">Reserve a data</p>
+        <h2 id="data-evento" class="event-date"><time datetime="2026-10-10">10 . 10 . 26</time></h2>
+        <p class="event-time"><time datetime="2026-10-10T16:00:00-03:00">16h</time></p>
+        <span class="fine-rule" aria-hidden="true"></span>
+        <h3 class="ceremony-title">Cerimônia &amp; recepção</h3>
+        <figure class="venue">
+          <img src="./veneza-line-art.png" width="1536" height="1024" alt="Desenho delicado do Veneza Eventos: bancos de madeira, corredor florido, altar e lagoa ao fundo." loading="lazy" decoding="async">
+          <figcaption>Veneza Eventos</figcaption>
+        </figure>
+        <address>Av. Getúlio Vargas, 2400<br>Lagoa Santa — MG</address>
+        <a id="map" class="btn btn-small" href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0xa67d522e4d36b5:0x3546c56e362db5b2?entry=s&amp;sa=X&amp;ved=2ahUKEwi5jbz9xc6YAxWpLrkGHe4TCvkQ4kB6BAgEEAA&amp;hl=pt" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 20 24" fill="none" aria-hidden="true"><path d="M10 22s8-8 8-13A8 8 0 0 0 2 9c0 5 8 13 8 13Z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>Localização</a>
+      </div>
+    </section>
+    <section id="presenca" class="rsvp-section section" aria-labelledby="rsvp-title">
+      <div class="section-inner">
+        <p class="eyebrow">Confirmação</p><h2 id="rsvp-title">Você vem?</h2>
+        <div class="rsvp-body">
+          <form id="formulario" aria-busy="false">
+            <div class="field"><label for="nome">Nome completo</label><input id="nome" name="nome" required minlength="3" maxlength="120" autocomplete="name" placeholder="Seu nome completo"></div>
+            <fieldset class="attendance">
+              <legend class="sr-only">Você poderá estar presente?</legend>
+              <label class="attendance-option is-selected"><input type="radio" name="presenca" value="sim" checked required><span>Estarei lá</span></label>
+              <label class="attendance-option"><input type="radio" name="presenca" value="nao" required><span>Não poderei ir</span></label>
+            </fieldset>
+            <div id="pessoas-campo" class="field"><label for="pessoas">Número de pessoas <span class="label-detail">(incluindo você)</span></label><input id="pessoas" name="pessoas" type="number" min="1" max="20" step="1" value="1" inputmode="numeric" required></div>
+            <div class="field"><label for="mensagem">Mensagem aos noivos <span class="label-detail">(opcional)</span></label><textarea id="mensagem" name="mensagem" rows="4" maxlength="1200" placeholder="Deixe um recado para nós…"></textarea></div>
+            <p id="form-erro" class="form-error" role="alert" hidden></p>
+            <button id="enviar-resposta" class="btn submit-btn" type="submit">Confirmar resposta</button>
+          </form>
+          <div id="resposta" class="response-card" tabindex="-1" aria-live="polite" aria-atomic="true" hidden>
+            <svg class="response-heart" viewBox="0 0 48 44" fill="none" aria-hidden="true"><path d="M24 39 6.5 22.3C-5 10.7 9-4.2 20.6 7.1L24 10.4l3.4-3.3C39-4.2 53 10.7 41.5 22.3Z" stroke="currentColor" stroke-width="1.2"/></svg>
+            <h3 id="resposta-titulo"></h3><p id="resposta-texto"></p><button id="editar-resposta" class="text-btn" type="button">Alterar resposta</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="presentes" class="gifts-section section" aria-labelledby="gifts-title">
+      <div class="section-inner">
+        <h2 id="gifts-title">Lista de presentes</h2>
+        <p class="gift-intro">Sua presença é o nosso maior presente.<br>Mas, se desejar nos presentear, escolha uma das opções abaixo ou nos faça um Pix.</p>
+        <div class="gift-grid">
+          <article class="gift-card"><div class="gift-image gift-chile" role="img" aria-label="Montanhas e lago de Torres del Paine, no Chile."></div><h3>Ajuda na lua de mel</h3><p class="gift-caption">Chile</p><button class="btn gift-button" type="button" data-pix data-presente="Ajuda na lua de mel" aria-label="Presentear com uma ajuda na lua de mel: copiar chave Pix">Presentear com este</button></article>
+          <article class="gift-card"><div class="gift-image gift-plates" role="img" aria-label="Conjunto de pratos de cerâmica branca."></div><h3>Conjunto de pratos</h3><p class="gift-caption">Para a nossa casa</p><button class="btn gift-button" type="button" data-pix data-presente="Conjunto de pratos" aria-label="Presentear com um conjunto de pratos: copiar chave Pix">Presentear com este</button></article>
+          <article class="gift-card"><div class="gift-image gift-glasses" role="img" aria-label="Duas taças de cristal sobre uma superfície clara."></div><h3>Jogo de taças</h3><p class="gift-caption">Para celebrar juntos</p><button class="btn gift-button" type="button" data-pix data-presente="Jogo de taças" aria-label="Presentear com um jogo de taças: copiar chave Pix">Presentear com este</button></article>
+          <article class="gift-card"><div class="gift-image gift-coffee" role="img" aria-label="Cafeteira preta com uma xícara branca."></div><h3>Cafeteira</h3><p class="gift-caption">Para os nossos dias</p><button class="btn gift-button" type="button" data-pix data-presente="Cafeteira" aria-label="Presentear com uma cafeteira: copiar chave Pix">Presentear com este</button></article>
+        </div>
+        <div class="other-gift"><p>Do seu jeito, com carinho.</p><button class="btn" type="button" data-pix data-presente="Outro item ou valor">Presentear com outro item ou valor</button></div>
+        <div id="pix-manual" class="pix-manual" hidden><label for="pix-chave">Chave Pix</label><input id="pix-chave" type="text" readonly value="dabivisualdesign@gmail.com" autocomplete="off" spellcheck="false"><p>Toque na chave para selecionar e copiar.</p><button id="pix-fechar" class="text-btn" type="button">Fechar</button></div>
+      </div>
+    </section>
+    <footer class="closing">
+      <div class="closing-content"><div class="embossed-monogram" role="img" aria-label="Monograma M e L em alto relevo, igual ao da capa"></div><p class="closing-message">Esperamos você<br>nesse dia especial.</p></div>
+      <small class="design-credit">Criado por Dabi Visual Design</small>
+    </footer>
+  </main>
+  <div id="pix-feedback" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

@@ -1,0 +1,81 @@
+CONVITE MARIANA & LUCAS — V13
+
+COMO COLOCAR NO GITHUB
+
+1. Extraia o ZIP completo.
+2. Envie index.html, os arquivos CSS/JS, as imagens, o vídeo e a fonte GreatVibes-Regular.woff para a raiz do repositório convitemarianaelucas.github.io.
+3. Todos os arquivos ficam juntos na mesma pasta/raiz; não há subpastas para criar. Não envie somente o ZIP ou somente o index.html.
+4. Substitua os arquivos com os mesmos nomes. Os nomes capa-v12.jpg e papel-v12.jpg foram mantidos porque são a capa e o papel já aprovados. Isso é intencional: o conteúdo interno desta entrega é V13.
+5. O GitHub Pages deve apontar para a raiz da branch usada pelo repositório. Após a publicação, recarregue a página. Os CSS/JS usam versão 13 na URL para atualizar o cache.
+
+O QUE ESTÁ NESTA VERSÃO
+
+• Abertura aprovada: laço preto se desfaz, uma ponta cai à esquerda e a outra à direita/inferior; depois o papel abre.
+• Primeira página com a fotografia aprovada dos noivos correndo em preto e branco, leve suavização de fundo, nomes manuscritos e a frase com a seta.
+• Data: 10 . 10 . 26 — 16h, conforme solicitado. Não há contagem regressiva.
+• Cerimônia e recepção no Veneza Eventos, Av. Getúlio Vargas, 2400, Lagoa Santa — MG, com desenho do local em PNG e botão do Google Maps.
+• Nome completo, presença ou ausência, quantidade de pessoas (incluindo quem responde), recado opcional e mensagens de agradecimento diferentes.
+• Quatro opções de presentes e uma opção de outro item/valor; todos os botões copiam a mesma chave Pix configurada.
+• Monograma em relevo extraído visualmente da mesma imagem da capa, frase manuscrita e crédito discreto no rodapé.
+
+CONFIRMAÇÃO DE PRESENÇA: COMO O REGISTRO FUNCIONA
+
+A aparência pública não contém mensagens de demonstração ou simulação. O formulário valida os campos, exibe o carregamento e mostra o agradecimento após o registro.
+
+Com formulario: '' em config.js (como entregue), as respostas ficam salvas SOMENTE no navegador do aparelho em que foram preenchidas. Elas não chegam a uma lista central dos noivos. Essa configuração permite apresentar e experimentar o convite sem enviar dados para terceiros. Se o navegador bloquear a gravação, o site informa que não conseguiu registrar; não mostra confirmação falsa.
+
+Para receber respostas de convidados reais em uma planilha, conecte o arquivo Code.gs como indicado abaixo. Uma confirmação remota só é mostrada quando o servidor retorna um recibo válido para aquela resposta. Não é necessário colocar avisos técnicos no convite.
+
+CONECTAR A PLANILHA DOS NOIVOS
+
+1. Crie uma planilha nova na conta que ficará responsável pelas respostas.
+2. Abra o editor do Google Apps Script associado à planilha e cole o conteúdo de Code.gs.
+3. Execute configurarPlanilha uma vez e conclua as autorizações solicitadas pelo Google. O script cria a aba “Respostas do convite”.
+4. Publique o projeto como aplicativo da Web, executado pelo proprietário, com acesso adequado para os convidados sem login. A conta/organização pode impor restrições a essa opção.
+5. Copie a URL de implantação que termina em /exec.
+6. Em config.js, preencha formulario: 'COLE_A_URL_AQUI'. Publique novamente o config.js atualizado.
+7. Faça um teste pelo link HTTPS do convite, enviando uma presença e uma ausência. Confira os registros na planilha antes de distribuir o convite.
+
+Campos da planilha: nome, presença/ausência, quantidade de pessoas, mensagem opcional, data do registro e identificador. Repetir uma tentativa não duplica a linha. Alterar a resposta do mesmo nome no mesmo navegador atualiza o registro anterior. O número de pessoas inclui quem preenche o formulário; a ausência fica com zero.
+
+Se você já usa uma implantação de uma versão anterior, atualize também o Code.gs e a implantação, pois esta versão acrescenta presença/ausência, quantidade, mensagem e verificação do recibo. O código preserva outras abas existentes.
+
+PRESENTES E PIX
+
+Chave configurada: dabivisualdesign@gmail.com, fornecida no pedido.
+
+Cada botão copia essa chave para a área de transferência. “Pix copiado!” indica somente que a cópia foi concluída; o site não inicia pagamento, não registra compra nem reserva o item. Não foram definidos valores. O convidado pode escolher o valor no aplicativo do banco.
+
+Para trocar a chave, edite pix em config.js. Se a cópia automática não for permitida pelo navegador, a própria página mostra o campo da chave para copiar manualmente.
+
+ARQUIVOS PRINCIPAIS
+
+index.html             Conteúdo e estrutura do convite.
+estilo.css             Fotografia de capa, tipografia, seções, formulário, presentes e rodapé.
+capa.css               Animação das folhas de papel.
+abertura.js            Controle de reprodução do laço e abertura do papel.
+convite.js             Formulário, registro, mensagens e cópia do Pix.
+config.js              URL da planilha, chave Pix, mapa e configurações.
+Code.gs                Código opcional do Google Apps Script para receber respostas.
+laco-abertura.mp4       Movimento aprovado do laço (V12), reutilizado integralmente.
+capa-v12.jpg            Imagem inicial aprovada.
+papel-v12.jpg           Papel e monograma em relevo aprovados.
+casal-jardim.webp       Foto em preto e branco aprovada para a primeira página.
+veneza-line-art.png     Esboço do local com transparência.
+presentes.webp          Imagens dos quatro presentes, organizadas em uma única folha; o CSS mostra cada imagem separadamente.
+GreatVibes-Regular.woff        Fonte manuscrita carregada pelo próprio site.
+LICENCA-GreatVibes.txt          Licença da fonte incluída.
+FONTE-GreatVibes.txt            Origem da fonte.
+
+FONTES E REFERÊNCIAS
+
+Endereço conferido no perfil do próprio espaço:
+https://www.casamentos.com.br/salao-casamento/veneza-eventos--e440224
+O link do botão de localização é o link enviado pela usuária.
+
+A ilustração do local foi criada com base na foto enviada, com bancos, altar e lagoa. A foto dos noivos e as imagens dos presentes são imagens criadas para a identidade visual deste convite. As fotografias dos presentes são ilustrativas, sem marca ou oferta comercial vinculada.
+
+Great Vibes — Robert Leuschke — SIL Open Font License 1.1.
+A fonte e sua licença estão incluídas, sem dependência de um serviço externo de fontes.
+
+A data 10/10/2026 às 16h foi usada exatamente como solicitada. Para alterar a data visível, edite o texto e os atributos datetime em index.html, os metadados no início do arquivo e as configurações correspondentes em config.js.

@@ -8,7 +8,6 @@
   const video = document.getElementById('bow-video');
   const skip = document.getElementById('skip-opening');
   const status = document.getElementById('opening-status');
-  const replay = document.getElementById('replay-opening');
   const mainLeaf = document.querySelector('.paper-main');
   if (!intro || !openButton || !main || !video) return;
 
@@ -32,7 +31,6 @@
     document.body.classList.remove('lock');
     skip.hidden = true;
     status.textContent = '';
-    replay.hidden = false;
     window.scrollTo(0, 0);
     main.focus({preventScroll:true});
   }
@@ -119,7 +117,6 @@
   });
   openButton.addEventListener('click', play);
   skip.addEventListener('click', finish);
-  replay.addEventListener('click', () => { initialize(); openButton.focus({preventScroll:true}); });
   intro.addEventListener('keydown', event => {
     if (event.key === 'Escape') finish();
     // Keep keyboard focus within the invitation cover until it opens.
