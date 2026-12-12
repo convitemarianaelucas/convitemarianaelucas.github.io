@@ -1,1 +1,41 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Convite de casamento — Mariana & Lucas</title><meta property="og:image" content="capa.jpg"><link rel="stylesheet" href="estilo.css?v=9"><link rel="stylesheet" href="capa.css?v=9"><script defer src="config.js"></script><script defer src="convite.js?v=9"></script><script defer src="abertura.js?v=9"></script></head><body><div id="intro"><button id="open" aria-label="Abrir convite"><span class="stage"><span class="paper left"></span><span class="paper right"></span><svg class="ribbon" viewBox="0 0 900 1600" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="satin" x1="0" y1="0" x2="0.2" y2="1"><stop stop-color="#080808"/><stop offset=".25" stop-color="#343434"/><stop offset=".48" stop-color="#111"/><stop offset=".72" stop-color="#050505"/><stop offset="1" stop-color="#292929"/></linearGradient></defs><g id="silk" fill="none" stroke="url(#satin)" stroke-width="77" stroke-linecap="butt" stroke-linejoin="round"><path id="band" d="M -80 1060 C 180 1055 320 1070 450 1060 C 600 1050 760 1060 980 1060"/><path id="thread"/><path id="knot" stroke-width="64" d="M 425 1045 Q 450 1078 475 1045"/></g></svg></span><span class="hint">Toque para abrir</span></button></div><main id="main"><section class="hero"><span class="eyebrow">O NOSSO CASAMENTO</span><h1>Mariana<br><i>&</i><br>Lucas</h1><p class="date">18 · 09 · 2027</p><p>O amor nos trouxe até aqui.<br>Queremos celebrar este dia com você.</p><a href="#evento" class="down">↓</a></section><section id="evento"><span class="eyebrow">RESERVE A DATA</span><h2>O grande dia</h2><p>Sábado, 18 de setembro de 2027<br>às 16 horas</p><div id="count" class="count"></div><h3>Cerimônia & recepção</h3><p>Local a definir</p><a id="map" class="btn" hidden>Como chegar</a></section><section><span class="eyebrow">SUA PRESENÇA É ESPECIAL</span><h2>Confirme sua presença</h2><p id="demo">Modelo demonstrativo — nenhum dado será enviado.</p><form id="formulario"><label for="nome">Nome conforme o convite</label><input id="nome" name="nome" required maxlength="120" autocomplete="name"><button class="btn">Confirmar presença</button></form><p id="resposta" role="status"></p></section><section><h2>Lista de presentes</h2><p>O maior presente é ter você conosco.</p><a id="gift" class="btn" hidden>Ver lista de presentes</a></section><footer>M │ L<br><small>Design por Dabi Visual Design</small></footer></main></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eee9df">
+  <title>Convite de Casamento | Mariana &amp; Lucas</title>
+  <meta name="description" content="O amor nos trouxe até aqui. Venha celebrar o casamento de Mariana e Lucas.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Convite de Casamento | Mariana &amp; Lucas">
+  <meta property="og:description" content="18 de setembro de 2027 — um dia para celebrar o amor.">
+  <meta property="og:url" content="https://convitemarianaelucas.github.io/">
+  <meta property="og:image" content="https://convitemarianaelucas.github.io/capa-v12.jpg">
+  <meta property="og:image:alt" content="Convite marfim com monograma M e L em relevo e laço preto.">
+  <link rel="stylesheet" href="./estilo.css?v=12">
+  <link rel="stylesheet" href="./capa.css?v=12">
+  <link rel="preload" href="./capa-v12.jpg" as="image">
+  <script defer src="./config.js"></script>
+  <script defer src="./convite.js?v=12"></script>
+  <script defer src="./abertura.js?v=12"></script>
+</head>
+<body>
+  <div id="intro" data-state="closed" hidden role="dialog" aria-modal="true" aria-label="Abrir o convite de Mariana e Lucas">
+    <div class="intro-background" aria-hidden="true"></div>
+    <div class="cover-stage" aria-hidden="true">
+      <div class="paper-space">
+        <div class="paper-leaf paper-main"></div>
+        <div class="paper-leaf paper-side"></div>
+      </div>
+      <video id="bow-video" muted playsinline webkit-playsinline preload="auto" poster="./capa-v12.jpg" disablepictureinpicture disableremoteplayback tabindex="-1">
+        <source src="./laco-abertura.mp4?v=12" type="video/mp4">
+      </video>
+    </div>
+    <button id="open" type="button" aria-label="Desamarrar o laço e abrir o convite">
+      <span class="opening-hint">Toque para abrir</span>
+    </button>
+    <p id="opening-status" role="status" aria-live="polite"></p>
+    <button id="skip-opening" type="button" hidden>Ver convite</button>
+  </div>
+<main id="main" tabindex="-1"><section class="hero"><span class="eyebrow">O NOSSO CASAMENTO</span><h1>Mariana<br><i>&</i><br>Lucas</h1><p class="date">18 · 09 · 2027</p><p>O amor nos trouxe até aqui.<br>Queremos celebrar este dia com você.</p><a href="#evento" class="down">↓</a></section><section id="evento"><span class="eyebrow">RESERVE A DATA</span><h2>O grande dia</h2><p>Sábado, 18 de setembro de 2027<br>às 16 horas</p><div id="count" class="count"></div><h3>Cerimônia & recepção</h3><p>Local a definir</p><a id="map" class="btn" hidden>Como chegar</a></section><section><span class="eyebrow">SUA PRESENÇA É ESPECIAL</span><h2>Confirme sua presença</h2><p id="demo">Modelo demonstrativo — nenhum dado será enviado.</p><form id="formulario"><label for="nome">Nome conforme o convite</label><input id="nome" name="nome" required maxlength="120" autocomplete="name"><button class="btn">Confirmar presença</button></form><p id="resposta" role="status"></p></section><section><h2>Lista de presentes</h2><p>O maior presente é ter você conosco.</p><a id="gift" class="btn" hidden>Ver lista de presentes</a></section><footer><button id="replay-opening" type="button" hidden>Rever abertura</button><br>M │ L<br><small>Design por Dabi Visual Design</small></footer></main></body></html>
