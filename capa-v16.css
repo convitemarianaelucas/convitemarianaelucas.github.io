@@ -1,4 +1,4 @@
-/* Abertura V18: indicação de toque próxima ao laço. */
+/* Abertura V19: indicação de toque um pouco abaixo do laço. */
 /* Continuous rendered satin opening, followed by the two paper folds.
    All URLs are in the same folder, for direct upload from a phone. */
 #intro {
@@ -108,7 +108,7 @@
   position: absolute;
   left: 20px;
   right: 20px;
-  top: min(calc(50% + var(--stage-height) * .22), calc(100% - 40px - env(safe-area-inset-bottom)));
+  top: min(calc(50% + var(--stage-height) * .25), calc(100% - 40px - env(safe-area-inset-bottom)));
   bottom: auto;
   font: 11px/1.6 Arial, sans-serif;
   letter-spacing: .25em;
