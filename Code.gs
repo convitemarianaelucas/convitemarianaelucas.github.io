@@ -7,7 +7,7 @@
 
 const NOME_ABA = 'Respostas do convite';
 const MAX_PESSOAS = 20;
-const CABECALHO = ['Recebido em', 'Nome completo', 'Resposta', 'Número de pessoas', 'Mensagem aos noivos', 'Identificador'];
+const CABECALHO = ['Recebido em', 'Nome', 'Resposta', 'Número de pessoas', 'Mensagem aos noivos', 'Identificador'];
 
 function configurarPlanilha() {
   const planilha = SpreadsheetApp.getActiveSpreadsheet();
@@ -29,7 +29,9 @@ function configurarPlanilha() {
     aba.getRange('E:E').setWrap(true);
   } else {
     const header = aba.getRange(1, 1, 1, CABECALHO.length).getValues()[0];
-    if (header.join('|') !== CABECALHO.join('|')) throw new Error('A aba já existe com outro formato. Use uma nova planilha para preservar os dados.');
+    const normalizedHeader = header.map((value, i) => i === 1 && value === 'Nome completo' ? 'Nome' : value);
+    if (normalizedHeader.join('|') !== CABECALHO.join('|')) throw new Error('A aba já existe com outro formato. Use uma nova planilha para preservar os dados.');
+    if (header[1] === 'Nome completo') aba.getRange(1, 2).setValue('Nome');
   }
   planilha.setSpreadsheetTimeZone('America/Sao_Paulo');
 }
@@ -53,7 +55,7 @@ function doPost(evento) {
     const pessoas = Number(data.pessoas);
     const mensagem = typeof data.mensagem === 'string' ? data.mensagem.trim() : '';
     const chave = typeof data.chave === 'string' ? data.chave : '';
-    if (nome.length < 3 || nome.length > 120 || nome.split(' ').length < 2) return respostaJson_({ ok: false });
+    if (nome.length === 0 || nome.length > 120) return respostaJson_({ ok: false });
     if (!['sim', 'nao'].includes(presenca) || mensagem.length > 1200) return respostaJson_({ ok: false });
     if (!Number.isInteger(pessoas) || (presenca === 'sim' ? pessoas < 1 || pessoas > MAX_PESSOAS : pessoas !== 0)) return respostaJson_({ ok: false });
     if (!/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(chave)) return respostaJson_({ ok: false });

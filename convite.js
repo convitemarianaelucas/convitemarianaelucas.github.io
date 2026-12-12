@@ -151,8 +151,8 @@
         return;
       }
       const name = nameInput.value.trim().replace(/\s+/g, ' ');
-      if (name.length < 3 || name.length > 120 || name.split(' ').length < 2) {
-        showError('Por favor, informe seu nome completo.', nameInput);
+      if (name.length === 0 || name.length > 120) {
+        showError('Por favor, informe seu nome.', nameInput);
         return;
       }
       const selected = form.querySelector('input[name="presenca"]:checked');
