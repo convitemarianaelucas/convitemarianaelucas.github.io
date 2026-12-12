@@ -1,8 +1,10 @@
-/* Abertura V16: papel e laço, sem avisos de carregamento na tela. */
+/* Abertura V18: indicação de toque próxima ao laço. */
 /* Continuous rendered satin opening, followed by the two paper folds.
    All URLs are in the same folder, for direct upload from a phone. */
 #intro {
   --paper-seam: 81.4%;
+  --stage-width: max(100vw, 56.25vh);
+  --stage-height: max(177.777778vw, 100vh);
   position: fixed;
   inset: 0;
   z-index: 1000;
@@ -19,8 +21,6 @@
   transition: opacity 1.35s ease;
 }
 .cover-stage {
-  --stage-width: max(100vw, 56.25vh);
-  --stage-height: max(177.777778vw, 100vh);
   position: absolute;
   left: 50%;
   top: 50%;
@@ -30,7 +30,7 @@
   perspective: 1600px;
 }
 @supports (height: 100dvh) {
-  .cover-stage {
+  #intro {
     --stage-width: max(100vw, 56.25dvh);
     --stage-height: max(177.777778vw, 100dvh);
   }
@@ -108,7 +108,8 @@
   position: absolute;
   left: 20px;
   right: 20px;
-  bottom: max(32px, calc(env(safe-area-inset-bottom) + 20px));
+  top: min(calc(50% + var(--stage-height) * .22), calc(100% - 40px - env(safe-area-inset-bottom)));
+  bottom: auto;
   font: 11px/1.6 Arial, sans-serif;
   letter-spacing: .25em;
   text-transform: uppercase;
@@ -123,12 +124,12 @@
 #intro[data-state="paper-opening"] #bow-video { visibility: hidden; }
 #intro[data-state="paper-opening"] #open { pointer-events: none; }
 @media(min-width:700px) {
-  .cover-stage {
+  #intro {
     --stage-width: 56.25vh;
     --stage-height: 100vh;
   }
   @supports (height:100dvh) {
-    .cover-stage { --stage-width: 56.25dvh; --stage-height: 100dvh; }
+    #intro { --stage-width: 56.25dvh; --stage-height: 100dvh; }
   }
 }
 @media(prefers-reduced-motion:reduce) {
