@@ -3,35 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="convite-version" content="16">
   <meta name="theme-color" content="#f5f2eb">
   <title>Convite de Casamento | Mariana &amp; Lucas</title>
-  <meta name="description" content="O amor nos trouxe até aqui. Queremos celebrar este dia com você. Mariana e Lucas — 10 de outubro de 2026, às 16h, no Veneza Eventos.">
+  <meta name="description" content="O amor nos trouxe até aqui. Queremos celebrar este dia com você. Mariana e Lucas — 10 de outubro de 2027, às 16h, no Veneza Eventos.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Convite de Casamento | Mariana &amp; Lucas">
-  <meta property="og:description" content="10 de outubro de 2026, às 16h. Veneza Eventos, Lagoa Santa.">
+  <meta property="og:description" content="10 de outubro de 2027, às 16h. Veneza Eventos, Lagoa Santa.">
   <meta property="og:url" content="https://convitemarianaelucas.github.io/">
   <meta property="og:image" content="https://convitemarianaelucas.github.io/capa-v12.jpg">
   <meta property="og:image:alt" content="Convite marfim com monograma M e L em relevo e laço preto.">
   <link rel="preload" href="./capa-v12.jpg" as="image">
   <link rel="preload" href="./casal-jardim.webp" as="image">
   <link rel="preload" href="./GreatVibes-Regular.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="./estilo.css?v=14">
-  <link rel="stylesheet" href="./capa.css?v=13">
-  <script defer src="./config.js?v=13"></script>
-  <script defer src="./convite.js?v=13"></script>
-  <script defer src="./abertura.js?v=13"></script>
+  <link rel="stylesheet" href="./estilo.css?v=16">
+  <link rel="stylesheet" href="./capa-v16.css">
+  <script defer src="./config.js?v=16"></script>
+  <script defer src="./convite.js?v=16"></script>
+  <script defer src="./abertura-v16.js"></script>
 </head>
 <body>
-  <div id="intro" data-state="closed" hidden role="dialog" aria-modal="true" aria-label="Abrir o convite de Mariana e Lucas">
+  <div id="intro" data-state="closed" tabindex="-1" hidden role="dialog" aria-modal="true" aria-label="Abrir o convite de Mariana e Lucas">
     <div class="intro-background" aria-hidden="true"></div>
     <div class="cover-stage" aria-hidden="true">
       <div class="paper-space"><div class="paper-leaf paper-main"></div><div class="paper-leaf paper-side"></div></div>
       <video id="bow-video" muted playsinline webkit-playsinline preload="auto" poster="./capa-v12.jpg" disablepictureinpicture disableremoteplayback tabindex="-1"><source src="./laco-abertura.mp4?v=13" type="video/mp4"></video>
     </div>
     <button id="open" type="button" aria-label="Desamarrar o laço e abrir o convite"><span class="opening-hint">Toque para abrir</span></button>
-    <p id="opening-status" role="status" aria-live="polite"></p>
-    <button id="skip-opening" type="button" hidden>Ver convite</button>
   </div>
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="nomes">
@@ -48,8 +47,8 @@
     <section id="evento" class="event-section section" aria-labelledby="data-evento">
       <div class="section-inner">
         <p class="eyebrow">Reserve a data</p>
-        <h2 id="data-evento" class="event-date"><time datetime="2026-10-10">10 . 10 . 26</time></h2>
-        <p class="event-time"><time datetime="2026-10-10T16:00:00-03:00">16h</time></p>
+        <h2 id="data-evento" class="event-date"><time datetime="2027-10-10">10 . 10 . 27</time></h2>
+        <p class="event-time"><time datetime="2027-10-10T16:00:00-03:00">16h</time></p>
         <span class="fine-rule" aria-hidden="true"></span>
         <h3 class="ceremony-title">Cerimônia &amp; recepção</h3>
         <figure class="venue">
@@ -62,7 +61,7 @@
     </section>
     <section id="presenca" class="rsvp-section section" aria-labelledby="rsvp-title">
       <div class="section-inner">
-        <p class="eyebrow">Confirmação</p><h2 id="rsvp-title">Você vem?</h2>
+        <h2 id="rsvp-title">Confirmação<br>de presença</h2>
         <div class="rsvp-body">
           <form id="formulario" aria-busy="false">
             <div class="field"><label for="nome">Nome completo</label><input id="nome" name="nome" required minlength="3" maxlength="120" autocomplete="name" placeholder="Seu nome completo"></div>

@@ -1,18 +1,26 @@
-CONVITE MARIANA & LUCAS — V13
+CONVITE MARIANA & LUCAS — V16
 
-COMO COLOCAR NO GITHUB
+COMO ATUALIZAR NO GITHUB
+
+Este ZIP contém o site completo, com todos os ajustes até a V16. Use os arquivos desta pasta extraída.
+A abertura não contém o botão Ver convite nem a mensagem Preparando a abertura.
+O ano foi corrigido para 2027 e o formulário usa o título Confirmação de presença.
+
+Depois de substituir os arquivos e concluir a publicação, confira por:
+https://convitemarianaelucas.github.io/?v=16
 
 1. Extraia o ZIP completo.
 2. Envie index.html, os arquivos CSS/JS, as imagens, o vídeo e a fonte GreatVibes-Regular.woff para a raiz do repositório convitemarianaelucas.github.io.
 3. Todos os arquivos ficam juntos na mesma pasta/raiz; não há subpastas para criar. Não envie somente o ZIP ou somente o index.html.
-4. Substitua os arquivos com os mesmos nomes. Os nomes capa-v12.jpg e papel-v12.jpg foram mantidos porque são a capa e o papel já aprovados. Isso é intencional: o conteúdo interno desta entrega é V13.
-5. O GitHub Pages deve apontar para a raiz da branch usada pelo repositório. Após a publicação, recarregue a página. Os CSS/JS usam versão 13 na URL para atualizar o cache.
+4. Substitua os arquivos com os mesmos nomes. Os nomes capa-v12.jpg e papel-v12.jpg foram mantidos porque são a capa e o papel já aprovados. Isso é intencional: o conteúdo interno desta entrega é V16.
+5. O novo index.html chama capa-v16.css e abertura-v16.js. Envie esses dois arquivos novos junto com os demais.
+6. O GitHub Pages deve apontar para a raiz da branch usada pelo repositório. Após a publicação, recarregue a página. Os CSS/JS usam versão 16 nos arquivos atualizados para atualizar o cache.
 
 O QUE ESTÁ NESTA VERSÃO
 
 • Abertura aprovada: laço preto se desfaz, uma ponta cai à esquerda e a outra à direita/inferior; depois o papel abre.
 • Primeira página com a fotografia aprovada dos noivos correndo em preto e branco, leve suavização de fundo, nomes manuscritos e a frase com a seta.
-• Data: 10 . 10 . 26 — 16h, conforme solicitado. Não há contagem regressiva.
+• Data: 10 . 10 . 27 — 16h, conforme solicitado. Não há contagem regressiva.
 • Cerimônia e recepção no Veneza Eventos, Av. Getúlio Vargas, 2400, Lagoa Santa — MG, com desenho do local em PNG e botão do Google Maps.
 • Nome completo, presença ou ausência, quantidade de pessoas (incluindo quem responde), recado opcional e mensagens de agradecimento diferentes.
 • Quatro opções de presentes e uma opção de outro item/valor; todos os botões copiam a mesma chave Pix configurada.
@@ -52,8 +60,8 @@ ARQUIVOS PRINCIPAIS
 
 index.html             Conteúdo e estrutura do convite.
 estilo.css             Fotografia de capa, tipografia, seções, formulário, presentes e rodapé.
-capa.css               Animação das folhas de papel.
-abertura.js            Controle de reprodução do laço e abertura do papel.
+capa-v16.css               Animação das folhas de papel.
+abertura-v16.js            Controle de reprodução do laço e abertura do papel.
 convite.js             Formulário, registro, mensagens e cópia do Pix.
 config.js              URL da planilha, chave Pix, mapa e configurações.
 Code.gs                Código opcional do Google Apps Script para receber respostas.
@@ -78,4 +86,4 @@ A ilustração do local foi criada com base na foto enviada, com bancos, altar e
 Great Vibes — Robert Leuschke — SIL Open Font License 1.1.
 A fonte e sua licença estão incluídas, sem dependência de um serviço externo de fontes.
 
-A data 10/10/2026 às 16h foi usada exatamente como solicitada. Para alterar a data visível, edite o texto e os atributos datetime em index.html, os metadados no início do arquivo e as configurações correspondentes em config.js.
+A data 10/10/2027 às 16h foi usada exatamente como solicitada. Para alterar a data visível, edite o texto e os atributos datetime em index.html, os metadados no início do arquivo e as configurações correspondentes em config.js.

@@ -4,7 +4,7 @@
   const byId = id => document.getElementById(id);
   const cfg = typeof conviteConfig === 'object' && conviteConfig ? conviteConfig : {};
   const endpoint = typeof cfg.formulario === 'string' ? cfg.formulario.trim() : '';
-  const storageKey = 'mariana-lucas:rsvp:2026-10-10';
+  const storageKey = 'mariana-lucas:rsvp:2027-10-10';
   const maxPeople = Number.isInteger(cfg.maxPessoas) ? Math.max(1, cfg.maxPessoas) : 20;
   const wait = ms => new Promise(resolve => window.setTimeout(resolve, ms));
 

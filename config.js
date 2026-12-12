@@ -7,5 +7,5 @@ const conviteConfig = {
   pix: 'dabivisualdesign@gmail.com',
   maxPessoas: 20,
   dataCurta: '10/10',
-  data: '2026-10-10T16:00:00-03:00'
+  data: '2027-10-10T16:00:00-03:00'
 };
